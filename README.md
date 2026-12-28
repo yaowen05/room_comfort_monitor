@@ -233,7 +233,7 @@ Build in stages. If a stage breaks, the bug is in what you just added.
 ### Step 1: sensors and display (no Wi-Fi)
 
 1. Wire the DHT11, the LDR and the 7-segment display.
-2. Flash the test sketches in `tests/`: `step1_dht` prints the temperature and humidity to the Serial Monitor (115200 baud), and `display_test` counts through the digits on the display. Add `Serial.println(analogRead(34))` to check the LDR. <!-- copy steps/step1_dht and steps/display_test into tests/ in the repo -->
+2. Flash the test sketches in `tests/`: `step1_dht_test` prints the temperature and humidity to the Serial Monitor (115200 baud), and `display_test` counts through the digits on the display. Add `Serial.println(analogRead(34))` to check the LDR. 
 3. Check:
    - Breathe on the DHT11: humidity should jump.
    - Cover the LDR: on the HW-486 the reading goes **up** when it's darker.
