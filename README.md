@@ -17,7 +17,7 @@ It talks to the fan directly over my home network (Tuya local protocol 3.5, whic
 - Automation that respects the user: manual overrides from a button or the phone dashboard, which hand control back to the sensors after an hour or with one tap.
 
 <p>
-  <img src="media/webpage.jpg" width="260" alt="Webpage dashboard">
+  <img src="media/webpage.jpg" width="360" alt="Webpage dashboard">
 </p>
 <p>
   <img src="media/build.jpg" width="360" alt="The finished breadboard">
