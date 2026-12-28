@@ -18,10 +18,12 @@ It talks to the fan directly over my home network (Tuya local protocol 3.5, whic
 
 <p>
   <img src="media/webpage.jpg" width="260" alt="Webpage dashboard">
+</p>
+<p>
   <img src="media/build.jpg" width="360" alt="The finished breadboard">
 </p>
 
-▶️ **[demo video]("media/demo.mp4")**
+▶️ **[demo video](media/demo.mp4)**
 
 ---
 
