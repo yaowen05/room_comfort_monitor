@@ -16,13 +16,12 @@ It talks to the fan directly over my home network (Tuya local protocol 3.5, whic
 - Closed-loop comfort control: heat index, hysteresis, rate limiting, and syncing with changes made from the fan's own app.
 - Automation that respects the user: manual overrides from a button or the phone dashboard, which hand control back to the sensors after an hour or with one tap.
 
-<!-- Replace with your own photos and clip -->
 <p>
-  <img src="docs/dashboard.png" width="260" alt="Phone dashboard">
-  <img src="docs/build.jpg" width="360" alt="The finished breadboard">
+  <img src="media/webpage.jpg" width="260" alt="Webpage dashboard">
+  <img src="media/build.jpg" width="360" alt="The finished breadboard">
 </p>
 
-▶️ **[30-second demo video]([link])**
+▶️ **[demo video](["media/demo.mp4"])**
 
 ---
 
