@@ -562,6 +562,7 @@ I had written a `Button` class but never called `begin()`, so the pins had no pu
 
 **14. The clap switch: one clap printed many times, and the fan came back at 0.**
 The sound module's LED stayed on until I found its pot is a multi-turn trimmer. Then each clap gave a burst of readings, so I added a lockout after the first edge. Next, the second clap was often missed: the module's LED flashed, but the program printed only one "Clapped". The loop was busy (DHT read, fan messages) during the few milliseconds the pin was HIGH. I moved the detection into an interrupt (`attachInterrupt`, `IRAM_ATTR`, `volatile` variables), and it now catches every clap. After a clap-off and clap-on, the fan sometimes stayed at 0 for a minute: `systemOff()` turned the fan off but didn't update `fanActualSpeed`, so the next decision thought the fan was still at the old speed and sent nothing. Pausing the whole loop while "off" also let the fan connection time out, so I moved the clap check after the connection upkeep.
+
 ---
 
 ## What I learned
@@ -586,7 +587,7 @@ The sound module's LED stayed on until I found its pot is a multi-turn trimmer. 
 - **The dashboard doesn't show whether the system is off by clap** yet.
 - **The page reloads every 2 s.** Switching to JavaScript `fetch()` of a JSON endpoint would update it without the flicker.
 - **The DHT11 is only accurate to about ±2 °C.** A DHT22, SHT31 or BME280 would be better.
-- **No history.** Logging readings would allow a daily graph, and the next project (a plant waterer) will log to Google Sheets.
+- **No history.** Logging readings would allow a daily graph.
 - **OTA updates** would let me flash it without unplugging it.
 
 ---
